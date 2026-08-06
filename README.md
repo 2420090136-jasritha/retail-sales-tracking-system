@@ -97,6 +97,4 @@ LinkedIn: https://www.linkedin.com/in/vemulapalli-jasritha-/
 
 ---
 
-## 📄 License
 
-This project is developed for academic and educational purposes.
